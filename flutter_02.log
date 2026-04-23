@@ -1,0 +1,67 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d chrome
+
+## exception
+
+SocketException: SocketException: Error event raised in event handler : error condition has been reset, port = 0
+
+```
+#0      _NativeSocket.multiplex (dart:io-patch/socket_patch.dart:1735:30)
+#1      _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:193:12)
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.41.7, on Ubuntu 24.04.4 LTS 6.17.0-20-generic, locale en_US.UTF-8)
+    [94ms]
+    • Flutter version 3.41.7 on channel stable at /home/nucleus/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision cc0734ac71 (4 days ago), 2026-04-15 21:21:08 -0700
+    • Engine revision 59aa584fdf
+    • Dart version 3.11.5
+    • DevTools version 2.54.2
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop,
+      enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file,
+      enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [3.5s]
+    • Android SDK at /home/nucleus/Android/Sdk
+    • Emulator version 36.5.10.0 (build_id 15081367) (CL:N/A)
+    • Platform android-36.1, build-tools 36.1.0
+    • Java binary at: /home/nucleus/Downloads/android-studio/jbr/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.10+-14961533-b1163.108)
+    • All Android licenses accepted.
+
+[✓] Chrome - develop for the web [16ms]
+    • Chrome at google-chrome
+
+[✗] Linux toolchain - develop for Linux desktop [257ms]
+    ✗ clang++ is required for Linux development.
+      It is likely available from your distribution (e.g.: apt install clang), or can be downloaded
+      from https://releases.llvm.org/
+    ✗ CMake is required for Linux development.
+      It is likely available from your distribution (e.g.: apt install cmake), or can be downloaded
+      from https://cmake.org/download/
+    ✗ ninja is required for Linux development.
+      It is likely available from your distribution (e.g.: apt install ninja-build), or can be
+      downloaded from https://github.com/ninja-build/ninja/releases
+    • pkg-config version 1.8.1
+    ! Unable to access driver information using 'eglinfo'.
+      It is likely available from your distribution (e.g.: apt install mesa-utils)
+
+[✓] Connected device (2 available) [137ms]
+    • Linux (desktop) • linux  • linux-x64      • Ubuntu 24.04.4 LTS 6.17.0-20-generic
+    • Chrome (web)    • chrome • web-javascript • Google Chrome 147.0.7727.101
+
+[✓] Network resources [1,502ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 1 category.
+```

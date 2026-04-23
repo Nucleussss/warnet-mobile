@@ -1,0 +1,28 @@
+gradlew
+gradlew.bat
+gradle/**
+bin/**
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+build/
+*.apk
+*.aab
+*.ipa
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+*.local
+
+ui-design/**
+
